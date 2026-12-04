@@ -15,7 +15,7 @@ The code will read the ATM90E36 Voltage and Current registers and display readin
 
 In addition, an output is also made to the RS485 port.
 
-No configuration, transmission or setup from the NB-IoT is provided in this test firmware. This is seperate code, so as to no complicate the examples.
+No configuration, transmission or setup from the NB-IoT is provided in this test firmware. This is separate code, so as to no complicate the examples.
 
 ### Example Code 
 
@@ -158,7 +158,7 @@ During any development, the firmware is carefully tested on the range of support
 
   
 
-Additional information, and other technical details on this project, maybe found in the related repository pages.
+Additional information, and other technical details on this project, may be found in the related repository pages.
 
   
 

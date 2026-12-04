@@ -161,7 +161,7 @@ During any development, the firmware is carefully tested on the range of support
 
   
 
-Additional information, and other technical details on this project, maybe found in the related repository pages.
+Additional information, and other technical details on this project, may be found in the related repository pages.
 
   
 

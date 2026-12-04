@@ -115,7 +115,7 @@ VSCode / Platform IO base, E32/E36 Registers/Code Merged, Adapted, Updated, Soft
 
 ## **Further Information**
 
-Additional information, and other technical details on this project, maybe found in the related repository pages.
+Additional information, and other technical details on this project, may be found in the related repository pages.
 
 **Repository Folders**
 
