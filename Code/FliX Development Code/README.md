@@ -1,3 +1,38 @@
+<!-- ditronix-code-index -->
+## Example index
+
+Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
+
+| Folder | Contents |
+| --- | --- |
+| [include](include/) | Firmware source and supporting files. |
+| [lib](lib/) | Supporting files and documentation. |
+| [src](src/) | Firmware source and supporting files. |
+
+### Files in this folder
+
+- [.gitignore](.gitignore)
+- [Configuration Header Examples.md](Configuration%20Header%20Examples.md)
+- [Domoticz Ouput Example.md](Domoticz%20Ouput%20Example.md)
+- [Firmware Configuration and Flashing.md](Firmware%20Configuration%20and%20Flashing.md)
+- [platformio.ini](platformio.ini)
+- [Terminal DAC_Calibrate.txt](Terminal%20DAC_Calibrate.txt)
+- [Terminal DAC_CalibrateSlowRamp.txt](Terminal%20DAC_CalibrateSlowRamp.txt)
+- [Terminal DAC_CalibrateStepRamp.txt](Terminal%20DAC_CalibrateStepRamp.txt)
+- [Terminal Example DAC Enabled.txt](Terminal%20Example%20DAC%20Enabled.txt)
+- [Terminal Example IPEC ATM90E32 AC.txt](Terminal%20Example%20IPEC%20ATM90E32%20AC.txt)
+- [Terminal Example IPEC ATM90E32 USB.txt](Terminal%20Example%20IPEC%20ATM90E32%20USB.txt)
+- [Terminal Example IPEM ATM90E32 3Phase.txt](Terminal%20Example%20IPEM%20ATM90E32%203Phase.txt)
+- [Terminal Example IPEM ATM90E32 AC.txt](Terminal%20Example%20IPEM%20ATM90E32%20AC.txt)
+- [Terminal Example IPEM ATM90E32 Split Phase.txt](Terminal%20Example%20IPEM%20ATM90E32%20Split%20Phase.txt)
+- [Terminal Example IPEM ATM90E32 USB.txt](Terminal%20Example%20IPEM%20ATM90E32%20USB.txt)
+- [Terminal Example IPEM ATM90E36 AC.txt](Terminal%20Example%20IPEM%20ATM90E36%20AC.txt)
+- [Terminal Example IPEM ATM90E36 USB.txt](Terminal%20Example%20IPEM%20ATM90E36%20USB.txt)
+- [Terminal Example IPEM with 1200W Halogen Heater.txt](Terminal%20Example%20IPEM%20with%201200W%20Halogen%20Heater.txt)
+- [Terminal Example PWM Enabled.txt](Terminal%20Example%20PWM%20Enabled.txt)
+- [Transformer Info.md](Transformer%20Info.md)
+<!-- /ditronix-code-index -->
+
  Dave Williams, DitroniX 2019-2025 (ditronix.net)
 
 NOTE: This original IPEM/IPEC firmware has been renamed to FliX and resides in https://github.com/DitroniX/FLIX-DitroniX-Power-Energy-Monitors-Firmware

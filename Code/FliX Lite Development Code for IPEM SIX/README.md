@@ -1,5 +1,22 @@
 # FliX - DitroniX Power Energy Monitor Firmware
 
+<!-- ditronix-code-index -->
+## Example index
+
+Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
+
+| Folder | Contents |
+| --- | --- |
+| [include](include/) | Firmware source and supporting files. |
+| [lib](lib/) | Supporting files and documentation. |
+| [src](src/) | Firmware source and supporting files. |
+
+### Files in this folder
+
+- [.gitignore](.gitignore)
+- [Example Output E32.md](Example%20Output%20E32.md)
+- [platformio.ini](platformio.ini)
+<!-- /ditronix-code-index -->
 
 ## FliX Lite Development Code for IPEM SIX
 

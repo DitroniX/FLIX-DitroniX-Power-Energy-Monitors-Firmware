@@ -1,3 +1,17 @@
+<!-- ditronix-code-index -->
+## Example index
+
+Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
+
+| Folder | Contents |
+| --- | --- |
+| [FliX Development Code](FliX%20Development%20Code/) | PlatformIO project files and examples. |
+| [FliX Lite Development Code - IPEM PiHat on ESPuno Pi Zero](FliX%20Lite%20Development%20Code%20-%20IPEM%20PiHat%20on%20ESPuno%20Pi%20Zero/) | PlatformIO project files and examples. |
+| [FliX Lite Development Code for IPEM NB-IoT](FliX%20Lite%20Development%20Code%20for%20IPEM%20NB-IoT/) | PlatformIO project files and examples. |
+| [FliX Lite Development Code for IPEM Plus](FliX%20Lite%20Development%20Code%20for%20IPEM%20Plus/) | PlatformIO project files and examples. |
+| [FliX Lite Development Code for IPEM SIX](FliX%20Lite%20Development%20Code%20for%20IPEM%20SIX/) | PlatformIO project files and examples. |
+<!-- /ditronix-code-index -->
+
 **FliX and FliX PiHat - DitroniX Power Energy Monitors Firmware**
 
 Also FliX Development Code - IPEM PiHat - ESPuno Pi Zero
@@ -60,4 +74,3 @@ Electronics Engineer | Software Developer | R&D Support | RF Engineering | Produ
 Life is one long exciting learning curve, help others by setting the seed to knowledge.
 
 ![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-

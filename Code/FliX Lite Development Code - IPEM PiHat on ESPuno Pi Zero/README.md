@@ -1,3 +1,25 @@
+<!-- ditronix-code-index -->
+## Example index
+
+Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
+
+| Folder | Contents |
+| --- | --- |
+| [include](include/) | Firmware source and supporting files. |
+| [src](src/) | Firmware source and supporting files. |
+
+### Files in this folder
+
+- [.gitignore](.gitignore)
+- [Configuration Header Examples.md](Configuration%20Header%20Examples.md)
+- [ESPuno Pi Zero - Header.png](ESPuno%20Pi%20Zero%20-%20Header.png)
+- [ESPuno Pi Zero - Pin Mapping Matrix.png](ESPuno%20Pi%20Zero%20-%20Pin%20Mapping%20Matrix.png)
+- [Firmware Configuration and Flashing.md](Firmware%20Configuration%20and%20Flashing.md)
+- [IPEM PiHat and IPEM PiHat Lite Mapping.jpg](IPEM%20PiHat%20and%20IPEM%20PiHat%20Lite%20Mapping.jpg)
+- [platformio.ini](platformio.ini)
+- [Transformer Info.md](Transformer%20Info.md)
+<!-- /ditronix-code-index -->
+
 Dave Williams, DitroniX 2019-2026 (ditronix.net)
 
 **Development Code - WORK-IN-PROGRESS - NOT FINALASED!!!**
