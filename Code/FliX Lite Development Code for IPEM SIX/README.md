@@ -172,43 +172,16 @@ During any development, the firmware is carefully tested on the range of support
    Functions and Wi-Fi integration such as OTA, Domoticz Integration
    etc. by Date Williams.
 
-  
+[Project README](https://github.com/DitroniX/FLIX-DitroniX-Power-Energy-Monitors-Firmware#readme)
 
-## **Further Information**
+## Further information
 
-  
-
-Additional information, and other technical details on this project, may be found in the related repository pages.
-
-  
-
-**Repository Folders**
-
-  
-
--  **Code**  *(Code examples for Arduino IDE and PlatformIO)*
-
--  **Datasheets and Information**  *(Component Datasheets, Schematics, Board Layouts, Photos, Technical Documentation)*
-
--  **Certification**  *(Related Repository Project or Part, Certification Information)*
-
-  
-
-**Repository Tabs**
-
-  
-
--  **Wiki**  *(Related Repository Wiki pages and Technical User Information)*
-
--  **Discussions**  *(Related Repository User Discussion Forum)*
-
--  **Issues**  *(Related Repository Technical Issues and Fixes)*
-
-  
-
-***
-
-  
+| Project resources | Community and support |
+| --- | --- |
+| [Code examples](https://github.com/DitroniX/FLIX-DitroniX-Power-Energy-Monitors-Firmware/tree/main/Code) for firmware and sketches | [Discussions](https://github.com/DitroniX/FLIX-DitroniX-Power-Energy-Monitors-Firmware/discussions) for questions and feedback |
+| [Project README](https://github.com/DitroniX/FLIX-DitroniX-Power-Energy-Monitors-Firmware#readme) for project background | [Issues](https://github.com/DitroniX/FLIX-DitroniX-Power-Energy-Monitors-Firmware/issues) for bug reports and fixes |
+| [Files and Code Folders](https://ditronix.github.io/repositories.html) for the repository directory | [Contact DitroniX](https://ditronix.net/pages/contact) |
+| [Code documentation](https://ditronix.github.io/code/FLIX-DitroniX-Power-Energy-Monitors-Firmware/) | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
 
 [Hackster](https://www.hackster.io/DitroniX) · [X / Twitter](https://twitter.com/DitroniX) · [LinkedIn](https://www.linkedin.com/in/g8puo/) · [Support the STEM projects](https://www.buymeacoffee.com/DitroniX)
 

@@ -214,6 +214,17 @@ Further information, details and code examples can be found on our wiki pages on
  - https://github.com/DitroniX/IPEX-IoT-Power-Energy-Controller-Expansion-Board
  - https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor
 
+[Project README](https://github.com/DitroniX/FLIX-DitroniX-Power-Energy-Monitors-Firmware#readme)
+
+## Further information
+
+| Project resources | Community and support |
+| --- | --- |
+| [Code examples](https://github.com/DitroniX/FLIX-DitroniX-Power-Energy-Monitors-Firmware/tree/main/Code) for firmware and sketches | [Discussions](https://github.com/DitroniX/FLIX-DitroniX-Power-Energy-Monitors-Firmware/discussions) for questions and feedback |
+| [Project README](https://github.com/DitroniX/FLIX-DitroniX-Power-Energy-Monitors-Firmware#readme) for project background | [Issues](https://github.com/DitroniX/FLIX-DitroniX-Power-Energy-Monitors-Firmware/issues) for bug reports and fixes |
+| [Files and Code Folders](https://ditronix.github.io/repositories.html) for the repository directory | [Contact DitroniX](https://ditronix.net/pages/contact) |
+| [Code documentation](https://ditronix.github.io/code/FLIX-DitroniX-Power-Energy-Monitors-Firmware/) | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
+
 [Hackster](https://www.hackster.io/DitroniX) · [X / Twitter](https://twitter.com/DitroniX) · [LinkedIn](https://www.linkedin.com/in/g8puo/) · [Support the STEM projects](https://www.buymeacoffee.com/DitroniX)
 
 **Dave Williams · Maidstone, UK**
