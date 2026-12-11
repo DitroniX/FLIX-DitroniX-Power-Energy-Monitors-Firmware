@@ -5,11 +5,13 @@
 
 Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
 
-| Folder | Contents |
+### Firmware and reference
+
+| Example or folder | What it provides |
 | --- | --- |
-| [include](include/) | Firmware source and supporting files. |
-| [lib](lib/) | Supporting files and documentation. |
-| [src](src/) | Firmware source and supporting files. |
+| [include](include/) | Header files for the parent project. |
+| [lib](lib/) | Project library files and library-directory guidance. |
+| [src](src/) | Implementation files for the parent project. |
 
 ### Files in this folder
 

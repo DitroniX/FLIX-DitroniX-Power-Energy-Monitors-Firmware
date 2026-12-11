@@ -3,13 +3,15 @@
 
 Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
 
-| Folder | Contents |
+### Metering and calibration
+
+| Example or folder | What it provides |
 | --- | --- |
-| [FliX Development Code](FliX%20Development%20Code/) | PlatformIO project files and examples. |
-| [FliX Lite Development Code - IPEM PiHat on ESPuno Pi Zero](FliX%20Lite%20Development%20Code%20-%20IPEM%20PiHat%20on%20ESPuno%20Pi%20Zero/) | PlatformIO project files and examples. |
-| [FliX Lite Development Code for IPEM NB-IoT](FliX%20Lite%20Development%20Code%20for%20IPEM%20NB-IoT/) | PlatformIO project files and examples. |
-| [FliX Lite Development Code for IPEM Plus](FliX%20Lite%20Development%20Code%20for%20IPEM%20Plus/) | PlatformIO project files and examples. |
-| [FliX Lite Development Code for IPEM SIX](FliX%20Lite%20Development%20Code%20for%20IPEM%20SIX/) | PlatformIO project files and examples. |
+| [FliX Development Code](FliX%20Development%20Code/) | Metering firmware example for this board or chip variant. Follow its own build and calibration notes. |
+| [FliX Lite Development Code - IPEM PiHat on ESPuno Pi Zero](FliX%20Lite%20Development%20Code%20-%20IPEM%20PiHat%20on%20ESPuno%20Pi%20Zero/) | Metering firmware example for this board or chip variant. Follow its own build and calibration notes. |
+| [FliX Lite Development Code for IPEM NB-IoT](FliX%20Lite%20Development%20Code%20for%20IPEM%20NB-IoT/) | Metering firmware example for this board or chip variant. Follow its own build and calibration notes. |
+| [FliX Lite Development Code for IPEM Plus](FliX%20Lite%20Development%20Code%20for%20IPEM%20Plus/) | Metering firmware example for this board or chip variant. Follow its own build and calibration notes. |
+| [FliX Lite Development Code for IPEM SIX](FliX%20Lite%20Development%20Code%20for%20IPEM%20SIX/) | Metering firmware example for this board or chip variant. Follow its own build and calibration notes. |
 <!-- /ditronix-code-index -->
 
 **FliX and FliX PiHat - DitroniX Power Energy Monitors Firmware**
