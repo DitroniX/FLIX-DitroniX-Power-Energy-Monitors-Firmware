@@ -52,11 +52,11 @@ Please see the [GitHub Code Folder for examples](https://github.com/DitroniX/IPE
 
   
 
-- [**Wiki Pages**](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki).
+- [**Wiki Pages**](https://ditronix.github.io/projects/ipem-plus/).
 
--  [**ATM90E36-Block-Diagram**](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/ATM90E36-Block-Diagram)
+-  [**ATM90E36-Block-Diagram**](https://ditronix.github.io/projects/ipem-plus/ATM90E36-Block-Diagram.html)
 
--  [**ATM90E36-Registers**](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/ATM90E36-Registers)
+-  [**ATM90E36-Registers**](https://ditronix.github.io/projects/ipem-plus/ATM90E36-Registers.html)
 
 ## **Test Setup**
 
@@ -76,9 +76,9 @@ The Single Phase jumpers are inserted, so the 12V AC voltage on input one, is al
 
 It is important to ensure the 2mm jumpers are inserted as shown below.
 
-[Jumper Positions](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/Jumper-Configurations)
+[Jumper Positions](https://ditronix.github.io/projects/ipem-plus/Jumper-Configurations.html)
 
-The [Single Phase](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/Jumper-Configurations#single-phase) is the ideal default baseline for your testing.
+The [Single Phase](https://ditronix.github.io/projects/ipem-plus/Jumper-Configurations.html#single-phase) is the ideal default baseline for your testing.
 
   
 
@@ -90,7 +90,7 @@ The code is developed using PlatformIO.
 
 Launch PlatformIO and open the FLiX Lite folder found in the code direcrtory.
 
-Platform IO setup information can be found in the [Wiki](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/PlatformIO-ESP32%E2%80%90C5)
+Platform IO setup information can be found in the [Wiki](https://ditronix.github.io/projects/ipem-plus/PlatformIO-ESP32%E2%80%90C5.html)
  
 
 ## **Options**

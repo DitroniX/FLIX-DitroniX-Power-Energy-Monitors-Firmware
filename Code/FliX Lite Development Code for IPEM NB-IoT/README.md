@@ -49,11 +49,11 @@ Please see the [GitHub Code Folder for examples](https://github.com/DitroniX/IPE
 
   
 
-- [**Wiki Pages**](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/wiki).
+- [**Wiki Pages**](https://ditronix.github.io/projects/ipem-nb-iot/).
 
--  [**ATM90E36-Block-Diagram**](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/wiki/ATM90E36-Block-Diagram)
+-  [**ATM90E36-Block-Diagram**](https://ditronix.github.io/projects/ipem-nb-iot/ATM90E36-Block-Diagram.html)
 
--  [**ATM90E36-Registers**](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/wiki/ATM90E36-Registers)
+-  [**ATM90E36-Registers**](https://ditronix.github.io/projects/ipem-nb-iot/ATM90E36-Registers.html)
 
 ## **Test Setup**
 
