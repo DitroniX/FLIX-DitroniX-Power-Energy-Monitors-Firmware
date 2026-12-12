@@ -1,5 +1,12 @@
 ## FliX and FliX PiHat - DitroniX Power Energy Monitors Firmware
 
+## Reference documents
+
+- **IPEM SIX** · [ATM90E32 register reference](https://ditronix.github.io/projects/ipem-six/ATM90E32-Registers)
+- **IPEM Plus** · [ATM90E36 register reference](https://ditronix.github.io/projects/ipem-plus/ATM90E36-Registers)
+- **IPEM NB-IoT** · [ATM90E36 register reference](https://ditronix.github.io/projects/ipem-nb-iot/ATM90E36-Registers)
+- **IPEM PiHat** · [ATM90E36A register reference](https://ditronix.github.io/projects/ipem-s3-ai/ATM90E36A-Registers)
+
 ### Current sensing and calibration
 
 Choose the hardware profile for the fitted meter. Each board’s CT and Rogowski guides cover the input settings. The firmware guides include the standard **100 A / 50 mA reference** and the **100–500 A CT** register and readout examples.
