@@ -1,3 +1,5 @@
+**PlatformIO environment** · `esp32c5` (board `esp32-c5-devkitc-1`). Use this project’s `platformio.ini`. Build with `pio run -e esp32c5`, then add `-t upload` to upload.
+
 
 
 ## Reference documents
