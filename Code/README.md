@@ -1,7 +1,7 @@
 <!-- ditronix-code-index -->
 ## Example index
 
-## Reference documents
+\r\n### Getting started\r\n\r\nOpen the selected example folder, review its README and configuration, then select the matching board, libraries, port and serial settings before uploading.\r\n\r\n## Reference documents
 
 - **IPEM SIX** · [ATM90E32 register reference](https://ditronix.github.io/projects/ipem-six/ATM90E32-Registers)
 - **IPEM Plus** · [ATM90E36 register reference](https://ditronix.github.io/projects/ipem-plus/ATM90E36-Registers)
@@ -92,4 +92,16 @@ Code/
 
 This tree lists the firmware and example areas in this repository.
 <!-- /codex-code-tree -->
+
+
+## Firmware tree
+
+```text
+Code/
+├── FliX Development Code/
+├── FliX Lite Development Code - IPEM PiHat on ESPuno Pi Zero/
+├── FliX Lite Development Code for IPEM NB-IoT/
+├── FliX Lite Development Code for IPEM Plus/
+├── FliX Lite Development Code for IPEM SIX/
+```
 
