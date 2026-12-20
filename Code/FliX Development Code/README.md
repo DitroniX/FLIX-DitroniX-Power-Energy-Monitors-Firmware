@@ -1,9 +1,58 @@
+## Project files
+
+<!-- ditronix-project-tree -->
+```text
+FliX Development Code/
+├── include/
+│   ├── ADC.h
+│   ├── ATM90E3x.h
+│   ├── DAC.h
+│   ├── Domoticz.h
+│   ├── EEPROM.h
+│   ├── Hardware.h
+│   ├── IPEX.h
+│   ├── MQTT.h
+│   ├── PWM-TEMP.h
+│   ├── PWM.h
+│   ├── WiFi-OTA.h
+│   └── Zabbix.h
+├── src/
+│   ├── ATM90E3x.cpp
+│   └── main.cpp
+├── Configuration Header Examples.md
+├── Domoticz Ouput Example.md
+├── Firmware Configuration and Flashing.md
+├── platformio.ini
+├── README.md
+├── Terminal DAC_Calibrate.txt
+├── Terminal DAC_CalibrateSlowRamp.txt
+├── Terminal DAC_CalibrateStepRamp.txt
+├── Terminal Example DAC Enabled.txt
+├── Terminal Example IPEC ATM90E32 AC.txt
+├── Terminal Example IPEC ATM90E32 USB.txt
+├── Terminal Example IPEM ATM90E32 3Phase.txt
+├── Terminal Example IPEM ATM90E32 AC.txt
+├── Terminal Example IPEM ATM90E32 Split Phase.txt
+├── Terminal Example IPEM ATM90E32 USB.txt
+├── Terminal Example IPEM ATM90E36 AC.txt
+├── Terminal Example IPEM ATM90E36 USB.txt
+├── Terminal Example IPEM with 1200W Halogen Heater.txt
+├── Terminal Example PWM Enabled.txt
+└── Transformer Info.md
+```
+<!-- /ditronix-project-tree -->
+
 **PlatformIO environment** · `wemos_d1_mini32` (board `wemos_d1_mini32`). Use this project’s `platformio.ini`. Build with `pio run -e wemos_d1_mini32`, then add `-t upload` to upload.
 
 <!-- ditronix-code-index -->
 ## Example index
 
 ## Reference documents
+
+- [IPEM SIX — Board devices and functions](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Functions)
+- [IPEM Plus — Board devices and functions](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Functions)
+- [IPEM NB-IoT — Board devices and functions](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Functions)
+- [IPEM PiHat — Board devices and functions](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/Board-Devices-and-Functions)
 
 - **IPEM SIX** · [CT clamps](https://ditronix.github.io/projects/ipem-six/AC-Current-and-Power---CT-Clamps) · [Rogowski coils](https://ditronix.github.io/projects/ipem-six/AC-Current-and-Power---Rogowski-Coils) · [ATM90E32AS firmware example values](https://ditronix.github.io/projects/ipem-six/ATM90E32AS-firmware-example-values) · [ATM90E32 register reference](https://ditronix.github.io/projects/ipem-six/ATM90E32-Registers)
 - **IPEM Plus** · [CT clamps](https://ditronix.github.io/projects/ipem-plus/AC-Current-and-Power---CT-Clamps) · [Rogowski coils](https://ditronix.github.io/projects/ipem-plus/AC-Current-and-Power---Rogowski-Coils) · [ATM90E36A firmware example values](https://ditronix.github.io/projects/ipem-plus/ATM90E36A-firmware-example-values) · [ATM90E36 register reference](https://ditronix.github.io/projects/ipem-plus/ATM90E36-Registers)
