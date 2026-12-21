@@ -117,7 +117,7 @@ The code is developed using PlatformIO.
 
 Launch PlatformIO and open the FLiX Lite folder found in the code direcrtory.
 
-Platform IO setup information can be found in the [Wiki](https://ditronix.github.io/projects/ipem-six/PlatformIO-ESP32%E2%80%90C5.html)
+Platform IO setup information can be found in the [Wiki](https://ditronix.github.io/projects/ipem-six/PlatformIO-ESP32-C5.html)
  
 
 ## **Options**

@@ -117,7 +117,7 @@ The code is developed using PlatformIO.
 
 Launch PlatformIO and open the FLiX Lite folder found in the code direcrtory.
 
-Platform IO setup information can be found in the [Wiki](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/wiki/PlatformIO-ESP32%E2%80%90C5)
+Platform IO setup information can be found in the [Wiki](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/wiki/PlatformIO-ESP32-C5)
  
 
 ## **Options**
