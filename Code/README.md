@@ -3,6 +3,16 @@
 
 \r\n### Getting started\r\n\r\nOpen the selected example folder, review its README and configuration, then select the matching board, libraries, port and serial settings before uploading.\r\n\r\n## Reference documents
 
+<!-- ditronix-code-introduction -->
+Use this folder to explore the code and firmware for **FliX Firmware**. Choose an example for your hardware, read its README, and check its dependencies and configuration before building or uploading.
+<!-- /ditronix-code-introduction -->
+
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/flix/) · [Discussions](https://github.com/DitroniX/FLIX-DitroniX-Power-Energy-Monitors-Firmware/discussions)
+<!-- /ditronix-guide-links -->
+
 - **IPEM SIX** · [ATM90E32 register reference](https://ditronix.github.io/projects/ipem-six/ATM90E32-Registers)
 - **IPEM Plus** · [ATM90E36 register reference](https://ditronix.github.io/projects/ipem-plus/ATM90E36-Registers)
 - **IPEM NB-IoT** · [ATM90E36 register reference](https://ditronix.github.io/projects/ipem-nb-iot/ATM90E36-Registers)

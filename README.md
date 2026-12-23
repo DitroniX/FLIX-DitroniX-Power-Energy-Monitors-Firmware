@@ -1,5 +1,11 @@
 ## FliX and FliX PiHat - DitroniX Power Energy Monitors Firmware
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/flix/) · [Code docs](https://docs.ditronix.net/code/FLIX-DitroniX-Power-Energy-Monitors-Firmware/) · [Discussions](https://github.com/DitroniX/FLIX-DitroniX-Power-Energy-Monitors-Firmware/discussions)
+<!-- /ditronix-guide-links -->
+
 ## Reference documents
 
 - **IPEM SIX** · [ATM90E32 register reference](https://ditronix.github.io/projects/ipem-six/ATM90E32-Registers)
@@ -92,7 +98,6 @@ This test code is OPEN SOURCE and formatted for easier viewing. It may be freely
 	 -  Supports only ATM90E36
 	 -  Supports IPEM PiHats via ESP32 Interposer
 	 -  Beta Release to GitHub delayed due to wanting to test on the preproduction ESPuno Pi Zero
-
 
 
 **Board Selection**
