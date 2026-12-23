@@ -3,7 +3,7 @@
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/flix/) · [Code docs](https://docs.ditronix.net/code/FLIX-DitroniX-Power-Energy-Monitors-Firmware/) · [Discussions](https://github.com/DitroniX/FLIX-DitroniX-Power-Energy-Monitors-Firmware/discussions)
+[Project overview](https://docs.ditronix.net/projects/flix/) · [Code docs](https://docs.ditronix.net/code/FLIX-DitroniX-Power-Energy-Monitors-Firmware/) · [Project updates](https://docs.ditronix.net/projects/flix/Updates) · [Discussions](https://github.com/DitroniX/FLIX-DitroniX-Power-Energy-Monitors-Firmware/discussions)
 <!-- /ditronix-guide-links -->
 
 ## Reference documents
