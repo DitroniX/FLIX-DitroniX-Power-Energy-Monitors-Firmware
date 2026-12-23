@@ -1,10 +1,25 @@
-## FliX and FliX PiHat - DitroniX Power Energy Monitors Firmware
+# FliX and FliX PiHat - DitroniX Power Energy Monitors Firmware
+
+<!-- ditronix-project-overview -->
+FliX provides configurable firmware and bring-up examples for supported DitroniX energy-monitoring boards.
+<!-- /ditronix-project-overview -->
 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
 [Project overview](https://docs.ditronix.net/projects/flix/) · [Code docs](https://docs.ditronix.net/code/FLIX-DitroniX-Power-Energy-Monitors-Firmware/) · [Project updates](https://docs.ditronix.net/projects/flix/Updates) · [Discussions](https://github.com/DitroniX/FLIX-DitroniX-Power-Energy-Monitors-Firmware/discussions)
 <!-- /ditronix-guide-links -->
+
+<!-- ditronix-project-at-a-glance -->
+## Project at a glance
+
+| What it offers | Details |
+| --- | --- |
+| Boards | Select the hardware profile for the fitted board and meter variant. |
+| Metering | ATM90E32/ATM90E36-related examples and calibration settings. |
+| Development | Bring-up testing and reusable interface examples. |
+| Use | Adapt the source and enabled features to the intended installation. |
+<!-- /ditronix-project-at-a-glance -->
 
 ## Reference documents
 
